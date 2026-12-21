@@ -1,0 +1,10 @@
+$ python3 deadline.py "2026-12-21 18:00" --from UTC --to Asia/Tokyo
+2026-12-22 03:00:00 JST (UTC+09:00)  Asia/Tokyo
+
+$ python3 deadline.py "2026-11-01 01:30" --from America/New_York --to UTC
+error: 2026-11-01 01:30 occurs twice in America/New_York (DST fall-back fold); use --on-fold earlier|later
+
+$ python3 -m unittest
+
+OK
+2026-12-22 03:00:00 JST (UTC+09:00)  Asia/Tokyo
